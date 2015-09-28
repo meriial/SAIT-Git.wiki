@@ -42,6 +42,7 @@ Your sass files should be in a directory called 'sass' and they should compile i
 * Create two pages: index.html and whatever.html
 * Set a body class of 'main' and 'whatever' respectively
 * Other than these body classes, the pages should use the same classes, but should look distinct from each other.
+* Nesting should not be more than 3-4 levels deep.
 
 ### Variables (1 mark)
 
