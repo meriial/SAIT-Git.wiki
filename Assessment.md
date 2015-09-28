@@ -29,7 +29,7 @@ Each team member should
 
 When finished, the team should accept and merge all their pull requests into the master branch.
 
-> What does the team build? You should build 2 HTML pages that demonstrate the Sass skill below.
+> Do not delete your branches. I will be using them for evaluation.
 
 ## Sass - 4 marks
 
