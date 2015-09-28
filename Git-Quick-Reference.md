@@ -44,4 +44,4 @@ Pull changes from remote
 
 or
 
-`git pull origin [branch]
+`git pull origin [branch]`
