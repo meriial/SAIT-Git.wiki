@@ -25,5 +25,5 @@ Students will be able to
 * use SASS variables
 * use SASS mixins
 * use SASS built-in functions
-* work with a framework like Bootstrap 4
+* work with a framework like Bootstrap 3
 * describe in general terms the differences between LESS and SASS
