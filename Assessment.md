@@ -35,17 +35,27 @@ When finished, the team should accept and merge all their pull requests into the
 
 Compile SASS using 
 
-### Nested rules
+Your sass files should be in a directory called 'sass' and they should compile into a single 'css/main.css' file.
 
-* Create two pages: index.html and admin.html
-* Set a body class of 'main' and 'admin' respectively
-* Using nested rules, give the pages different styling
+### Nested rules (1 mark)
 
-### Variables
+* Create two pages: index.html and whatever.html
+* Set a body class of 'main' and 'whatever' respectively
+* Other than these body classes, the pages should use the same classes, but should look distinct from each other.
 
-* Create variables for your page's colour scheme.
-* Built-In Functions
-* Modularized Imports
+### Variables (1 mark)
+
+* Create a _variables.scss file that contains properties that you want to be able to easily customize for your 'theme': colours and fonts
+
+### Built-in function (1 mark)
+
+* Using your colour variables from above, using a single colour hex value, generate a colour scheme using Sass's colour functions
+
+### Modularized Imports (1 mark)
+
+* Break your styles into sensible separate files (header, tables, admin, whatever), and import them. Your primary scss file should consist only of imports.
+
+* Import bootstrap-sass (using bower) and @include bootstrap in your scss so that you have a single css file to link to. Override some of bootstrap's variables (colours are the easiest). Use @extend to create a grid system without using any bootstrap-specific markup.
 
 ## Professionalism - 2 marks
 
