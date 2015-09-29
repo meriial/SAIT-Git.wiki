@@ -75,3 +75,5 @@ The final lab will produce 2 repositories.
 * The other is your work with a team.
 
 Both should demonstrate your Sass and Git skills.
+
+# IT IS YOUR RESPONSIBILITY TO ENSURE THAT THE INSTRUCTOR HAS ACCESS TO YOUR REPOSITORIES *BEFORE* END-OF-DAY (3p.m.) WEDNESDAY.
