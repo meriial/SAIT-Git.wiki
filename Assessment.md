@@ -16,7 +16,7 @@ Total marks: 10
 
 ### Collaborate with a team (2 marks)
 
-* Find a team of 2-3. Come up with a company name. (Imagine you are creating a startup. What is your startup name?)
+* Find a team of 3. Come up with a company name. (Imagine you are creating a startup. What is your startup name?)
 * Create a single repo for the team. Name it WBDV-CompanyName.
 * Make sure each team member has access to the repo
 * Invite the instructor (username: meriial) to be an admin in the team.
