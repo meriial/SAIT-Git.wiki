@@ -9,7 +9,7 @@ Students will be able to
 * create branches for feature work
 * deal with merge conflicts
 * collaborate with others using pull requests
-* be able to do perform some basic git commands from the command line
+* be able to perform some git commands from the command line
 
 ## Sass
 
