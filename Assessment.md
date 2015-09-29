@@ -5,6 +5,7 @@ Total marks: 10
 ### Git Basics (1 mark)
 
 * Create and clone repo on BitBucket. It should be named WDBV-[Firstname][Lastname].
+* Your repo should contain your Sass work, below.
 * Invite instructor (username: meriial) to be admin on your repo, create branch, commit changes and merge them into master branch
 
 > Bonus Mark: Log in from home in the evening. Change your username to be something different like 'BillyAtHome', (but still use the same account), make a change, commit and push.
@@ -12,7 +13,7 @@ Total marks: 10
 ### Create and resolve a merge conflict (1 mark)
 
 * Using branches, create a situation where merging the branches results in a conflict.
-* Resolve the conflict.
+* Resolve the conflict. Say how you resolved the conflict in your commit message.
 
 ### Collaborate with a team (2 marks)
 
@@ -24,6 +25,7 @@ Total marks: 10
 Each team member should
 
 * create a branch
+* do work on the branch that contributes meaningfully to the overall product
 * create a pull request
 * comment on the other team members' pull requests
 
@@ -50,15 +52,26 @@ Your sass files should be in a directory called 'sass' and they should compile i
 
 ### Built-in function (1 mark)
 
-* Using your colour variables from above, using a single colour hex value, generate a colour scheme using Sass's colour functions
+* Using your colour variables from above, using a single colour hex value, generate a colour scheme using Sass's colour functions. Create $primaryColour, $primaryLight, $primaryDark and $accentColour variables, using them in your styles.
 
 ### Modularized Imports (1 mark)
 
 * Break your styles into sensible separate files (header, tables, admin, whatever), and import them. Your primary scss file should consist only of imports.
 
-* Import bootstrap-sass (using bower) and @include bootstrap in your scss so that you have a single css file to link to. Override some of bootstrap's variables (colours are the easiest). Use @extend to create a grid system without using any bootstrap-specific markup.
+* Import bootstrap-sass (using bower) and @import bootstrap in your scss so that you have a single css file to link to. Override some of bootstrap's variables (colours are the easiest). Use @extend to create a grid system without using any bootstrap-specific markup. (i.e. using semantic markup)
 
 ## Professionalism - 2 marks
 
-* Punctual
+* Commit your work regularly throughout the day. The instructor will periodically ask you to "commit your work now". The mark will be awarded if the commits are made and demonstrate work being done.
 * Takes Initiative To Solve Problems (ask a question that describes your problem, what you have tried, and one option you have not yet tried)
+
+> Bonus mark for commitment to excellence with your 'startup' work.
+
+## Summary
+
+The final lab will produce 2 repositories. 
+
+* One is your own.
+* The other is your work with a team.
+
+Both should demonstrate your Sass and Git skills.
