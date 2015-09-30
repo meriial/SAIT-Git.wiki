@@ -19,3 +19,39 @@ or, more conveniently, watch an entire directory
 
 `sass --watch path/to/source_directory:path/to/destination_directory`
 
+### Nested rules
+
+```sass
+.parent {
+  rule: value;
+  .child {
+    rule: value;
+  }
+}
+```
+
+### Variables
+
+```sass
+$colour: #345;
+
+.parent {
+  color: $colour;
+}
+```
+
+### Imported Files
+
+Where '_otherfile.scss' exists in the same directory as the current file
+
+```sass
+@include "otherfile"
+```
+
+### Built-in functions
+
+```sass
+.parent {
+  color: lighten(red, 10%);
+}
+```
