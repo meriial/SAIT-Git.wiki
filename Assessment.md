@@ -58,7 +58,7 @@ Your sass files should be in a directory called 'sass' and they should compile i
 
 * Break your styles into sensible separate files (header, tables, admin, whatever), and import them. Your primary scss file should consist only of imports.
 
-* Import bootstrap-sass (using bower) and @import bootstrap in your scss so that you have a single css file to link to. Override some of bootstrap's variables (colours are the easiest). Use @extend to create a grid system without using any bootstrap-specific markup. (i.e. using semantic markup)
+> Bonus Mark: Import bootstrap-sass (using bower) and @import bootstrap in your scss so that you have a single css file to link to. Override some of bootstrap's variables (colours are the easiest). Use @extend to create a grid system without using any bootstrap-specific markup. (i.e. using semantic markup)
 
 ## Professionalism - 2 marks
 
