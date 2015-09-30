@@ -2,6 +2,12 @@
 
 https://git-scm.com/
 
+### Tutorials and Reference
+
+https://www.atlassian.com/git/tutorials/
+
+https://git-scm.com/book/en/v2
+
 ### Basic Installation
 
 https://git-scm.com/downloads
