@@ -38,6 +38,10 @@ And lastly push to remote...
 
 `git push`
 
+### Create a branch
+
+`git checkout -b new_branch`
+
 ### Retrieve changes that someone else has made.
 
 This could be you on another computer (e.g. home and work) or a teammate.
