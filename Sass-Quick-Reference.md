@@ -6,7 +6,9 @@ http://sass-lang.com/
 
 http://sass-lang.com/guide
 
-http://thesassway.com/guides (more advanced articles{
+http://thesassway.com/guides (more advanced articles)
+
+https://scotch.io/tutorials/getting-started-with-sass
 
 ### Simple Installation
 
