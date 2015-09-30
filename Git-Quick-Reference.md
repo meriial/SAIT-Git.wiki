@@ -12,36 +12,40 @@ install Atlassian SourceTree Git GUI
 
 https://www.atlassian.com/software/sourcetree/overview
 
-### Basic Usage
+---
 
-Create a new repo
+## Basic Usage
+
+### Create a repo
 
 `git init`
 
-Clone a new repo
+### Clone an existing repo
 
 `git clone [repoURL]`
 
-Stage all changed/new files for commit
+### Basic Backup
+
+Stage all changed/new files for commit...
 
 `git add .`
 
-Commit
+Then commit...
 
 `git commit -m "[Helpful Commit Message]"`
 
-Push to remote
+And lastly push to remote...
 
 `git push`
 
-Note that sometimes you need to be more specific about where you're pushing to. You might need to say
+### Retrieve changes that someone else has made.
 
-`git push origin [branch]` (branch will often = 'master' when first getting started)
+This could be you on another computer (e.g. home and work) or a teammate.
 
 Pull changes from remote
 
 `git pull`
 
-or
+or, to pull a specific branch
 
 `git pull origin [branch]`
