@@ -2,6 +2,8 @@
 
 http://sass-lang.com/
 
+http://sass-lang.com/documentation/Sass/Script/Functions.html (function docs)
+
 ### Tutorials and Reference
 
 http://sass-lang.com/guide
