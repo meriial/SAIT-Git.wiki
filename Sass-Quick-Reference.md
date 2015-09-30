@@ -50,6 +50,8 @@ Where '_otherfile.scss' exists in the same directory as the current file
 
 ### Built-in functions
 
+Built-in function documentation: http://sass-lang.com/documentation/Sass/Script/Functions.html
+
 ```sass
 .parent {
   color: lighten(red, 10%);
