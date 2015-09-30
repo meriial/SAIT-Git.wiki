@@ -65,8 +65,6 @@ Your sass files should be in a directory called 'sass' and they should compile i
 * Commit your work regularly throughout the day. The instructor will periodically ask you to "commit your work now". The mark will be awarded if the commits are made and demonstrate work being done.
 * Takes Initiative To Solve Problems (ask a question that describes your problem, what you have tried, and one option you have not yet tried)
 
-> Bonus mark for commitment to excellence with your team 'startup' work.
-
 ## Summary
 
 The final lab will produce 2 repositories. 
