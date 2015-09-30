@@ -2,6 +2,12 @@
 
 http://sass-lang.com/
 
+### Tutorials and Reference
+
+http://sass-lang.com/guide
+
+http://thesassway.com/guides (more advanced articles{
+
 ### Simple Installation
 
 * Install ruby
