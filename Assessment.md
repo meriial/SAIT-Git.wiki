@@ -41,9 +41,7 @@ Your sass files should be in a directory called 'sass' and they should compile i
 
 ### Nested rules (1 mark)
 
-* Create two pages: index.html and whatever.html
-* Set a body class of 'main' and 'whatever' respectively
-* Other than these body classes, the pages should use the same classes, but should look distinct from each other.
+* Demonstrate the use of nested styles in SASS.
 * Nesting should not be more than 3-4 levels deep.
 
 ### Variables (1 mark)
