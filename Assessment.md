@@ -1,4 +1,4 @@
-Total marks: 10
+Total marks: 9
 
 ## Git - 4 marks
 
@@ -10,7 +10,10 @@ Total marks: 10
 
 > Bonus Mark: Log in from home in the evening. Change your username to be something different like 'BillyAtHome', (but still use the same account), make a change, commit and push.
 
-### Create and resolve a merge conflict (1 mark)
+
+### Create and resolve a merge conflict (1 BONUS mark)
+
+> As mentioned in class, I'm not going to assess you on this, but if you do it, I will award a bonus mark.
 
 * Using branches, create a situation where merging the branches results in a conflict.
 * Resolve the conflict. Say how you resolved the conflict in your commit message.
