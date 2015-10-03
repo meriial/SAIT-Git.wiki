@@ -15,7 +15,9 @@ https://scotch.io/tutorials/getting-started-with-sass
 ### Simple Installation
 
 * Install ruby - http://rubyinstaller.org/
+* Make sure that ruby is installed by running `ruby -v`
 * run `gem install sass`
+* Make sure that sass is installed by running `sass -v`
 
 ### Basic Usage:
 
