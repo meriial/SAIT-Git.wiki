@@ -19,6 +19,8 @@ https://scotch.io/tutorials/getting-started-with-sass
 * run `gem install sass`
 * Make sure that sass is installed by running `sass -v`
 
+> If you are using the terminal in SourceTree, you may need to quit and restart SourceTree for the terminal to be able to 'see' these programs.
+
 ### Basic Usage:
 
 `sass source.scss destination.css`
