@@ -68,7 +68,7 @@ Your sass files should be in a directory called 'sass' and they should compile i
 * demonstrates active learning in and out of class
 * good communication, friendly, engaging, positive attitude
 * punctual and accountable
-* demonstrates mastery of the material
+* demonstrates mastery of the material and extends learning beyond curriculum
 
 ### Would hire you at $15-20/hour as a short-term intern with potential for extension/raise. (2 marks)
 
