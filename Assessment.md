@@ -61,7 +61,7 @@ Your sass files should be in a directory called 'sass' and they should compile i
 
 > Bonus Mark: Import bootstrap-sass (using bower) and @import bootstrap in your scss so that you have a single css file to link to. Override some of bootstrap's variables (colours are the easiest). Use @extend to create a grid system without using any bootstrap-specific markup. (i.e. using semantic markup)
 
-## "Would I Hire You?" (3 marks)
+## "Would I Hire You?" - 3 marks
 
 ### Would hire you at $20-25/hour as a Junior Developer. (3 marks)
 
