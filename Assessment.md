@@ -75,7 +75,7 @@ Your sass files should be in a directory called 'sass' and they should compile i
 * demonstrates active learning in and out of class
 * good communication, friendly, engaging
 * punctual and accountable
-* demonstrates herculean effort to master material
+* demonstrates herculean effort to master material, with evidence of progress
 
 ### Would bring you on as an unpaid, short-term intern. (1 mark)
 
