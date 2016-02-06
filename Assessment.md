@@ -79,8 +79,8 @@ Your sass files should be in a directory called 'sass' and they should compile i
 
 ### Would bring you on as an unpaid, short-term intern. (1 mark)
 
-* demonstrates mastery of the material
-* demonstrates active learning in class (but not outside of class)
+* demonstrates competence with the material
+* demonstrates active learning in class, but not outside of class
 * friendly, positive attitude
 * punctual and accountable
 
