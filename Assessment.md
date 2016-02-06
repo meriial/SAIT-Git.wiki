@@ -70,7 +70,7 @@ Your sass files should be in a directory called 'sass' and they should compile i
 * good communication, friendly, engaging
 * punctual and accountable
 
-### 2 Would hire you at $15-20/hour as a short-term intern with potential for extension/raise. (2 marks)
+### Would hire you at $15-20/hour as a short-term intern with potential for extension/raise. (2 marks)
 
 * demonstrates active learning in and out of class
 * good communication, friendly, engaging
