@@ -63,12 +63,24 @@ Your sass files should be in a directory called 'sass' and they should compile i
 
 ## "Would I Hire You?" (3 marks)
 
-3 - Would hire you at $20-25/hour as a Junior Developer.
-2 - Would hire you at $15-20/hour as a short-term intern with potential for extension/raise.
-1 - Would bring you on as an unpaid, short-term intern.
-0 - Would not work with you.
+### 3 (Would hire you at $20-25/hour as a Junior Developer.)
 
-> Bonus mark for extra care in the design of your pages.
+* demonstrates active learning in and out of class
+* demonstrates mastery of the material
+* good communication, friendly, engaging
+* punctual and accountable
+
+### 2 (Would hire you at $15-20/hour as a short-term intern with potential for extension/raise.)
+
+* demonstrates active learning in and out of class
+* good communication, friendly, engaging
+* punctual and accountable
+
+### 1 (Would bring you on as an unpaid, short-term intern.)
+
+* demonstrates mastery of the material
+
+### 0 - Would not work with you.
 
 ## Summary
 
