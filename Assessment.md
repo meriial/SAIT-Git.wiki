@@ -66,14 +66,14 @@ Your sass files should be in a directory called 'sass' and they should compile i
 ### Would hire you at $20-25/hour as a Junior Developer. (3 marks)
 
 * demonstrates active learning in and out of class
-* good communication, friendly, engaging, positive attitude
+* good communication, friendly, engaging, positive and respectful attitude
 * punctual and accountable
 * demonstrates mastery of the material and extends learning beyond curriculum
 
 ### Would hire you at $15-20/hour as a short-term intern with potential for extension/raise. (2 marks)
 
 * demonstrates active learning in and out of class
-* good communication, friendly, engaging, positive attitude
+* good communication, friendly, engaging, positive and respectful attitude
 * punctual and accountable
 * demonstrates herculean effort to master material, with evidence of progress
 
@@ -81,7 +81,7 @@ Your sass files should be in a directory called 'sass' and they should compile i
 
 * demonstrates competence with the material
 * demonstrates active learning in class, but not outside of class
-* friendly, positive attitude
+* friendly, positive and respectful attitude
 * punctual and accountable
 
 ### Would not work with you. (0 marks)
