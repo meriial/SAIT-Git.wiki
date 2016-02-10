@@ -19,11 +19,13 @@ Total marks: 10
 * Create a single repo for the team. Name it WBDV-CompanyName.
 * Make sure each team member has access to the repo
 * Invite the instructor (username: meriial) to be an admin in the team.
+* Team members should coordinate to create an index.html and main.scss file, as well as _layout, _colours and _typography files.
 
 Each team member should
 
 * create a branch
-* do work on the branch that contributes meaningfully to the overall product
+* create a separate page for the site that has a link from index.html (ideas: about, team, contact us)
+* create an .scss file that contains page-specific styles (layouts, background images...) that is imported in main.scss
 * create a pull request
 * comment on the other team members' pull requests
 
