@@ -58,6 +58,8 @@ Your sass files should be in a directory called 'sass' and they should compile i
 
 ## "Would I Hire You?" - 3 marks
 
+* Make sure I have access to your journal in your personal (not team) repo. I will use that to help assess your out-of-class learning.
+
 ### Would hire you at $20-25/hour as a Junior Developer. (3 marks)
 
 * demonstrates active learning in and out of class
@@ -85,7 +87,7 @@ Your sass files should be in a directory called 'sass' and they should compile i
 
 The final lab will produce 2 repositories. 
 
-* One is your own.
+* One is your own. It will include your sass work and also your journal.
 * The other is your work with a team.
 
 Both should demonstrate your Sass and Git skills.
