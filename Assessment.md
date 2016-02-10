@@ -1,19 +1,14 @@
-Total marks: 9
+Total marks: 10
 
 ## Git - 4 marks
 
-### Git Basics (2 marks)
+### Git Basics (1 mark)
 
 * Create and clone repo on BitBucket. It should be named WDBV-[Firstname][Lastname].
 * Your repo should contain your Sass work, below.
 * Invite instructor (username: meriial) to be admin on your repo, create branch, commit changes and merge them into master branch
 
-> Bonus Mark: Log in from home in the evening. Change your username to be something different like 'BillyAtHome', (but still use the same account), make a change, commit and push.
-
-
-### Create and resolve a merge conflict (1 BONUS mark)
-
-> As mentioned in class, I'm not going to assess you on this, but if you do it, I will award a bonus mark.
+### Create and resolve a merge conflict (1 mark)
 
 * Using branches, create a situation where merging the branches results in a conflict.
 * Resolve the conflict. Say how you resolved the conflict in your commit message.
@@ -32,7 +27,7 @@ Each team member should
 * create a pull request
 * comment on the other team members' pull requests
 
-When finished, the team should accept and merge all their pull requests into the master branch.
+When finished, the team should accept and merge all their pull requests into the master branch. All merge conflicts should be resolved.
 
 > Do not delete your branches. I will be using them for evaluation.
 
@@ -57,9 +52,7 @@ Your sass files should be in a directory called 'sass' and they should compile i
 
 ### Modularized Imports (1 mark)
 
-* Break your styles into sensible separate files (header, tables, admin, whatever), and import them. Your primary scss file should consist only of imports.
-
-> Bonus Mark: Import bootstrap-sass (using bower) and @import bootstrap in your scss so that you have a single css file to link to. Override some of bootstrap's variables (colours are the easiest). Use @extend to create a grid system without using any bootstrap-specific markup. (i.e. using semantic markup)
+* Break your styles into sensible separate files (header, tables, admin, layout, whatever), and import them. Your primary scss file should consist only of imports. Don't forget to use your _variables.scss file from above.
 
 ## "Would I Hire You?" - 3 marks
 
