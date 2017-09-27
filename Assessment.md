@@ -33,28 +33,6 @@ When finished, the team should accept and merge all their pull requests into the
 
 > Do not delete your branches. I will be using them for evaluation.
 
-## Sass - 3 marks
-
-Compile SASS using 
-
-Your sass files should be in a directory called 'sass' and they should compile into a single 'css/main.css' file.
-
-### Nested rules (1 mark)
-
-* Demonstrate the use of nested styles in SASS.
-* Nesting should not be more than 3-4 levels deep.
-
-### Variables (1/2 mark)
-
-* Create a _variables.scss file that contains properties that you want to be able to easily customize for your 'theme': colours and fonts
-
-### Built-in function (1/2 mark)
-
-* Using your colour variables from above, using a single colour hex value, generate a colour scheme using Sass's colour functions. Create $primaryColour, $primaryLight, $primaryDark and $accentColour variables, using them in your styles.
-
-### Modularized Imports (1 mark)
-
-* Break your styles into sensible separate files (header, tables, admin, layout, whatever), and import them. Your primary scss file should consist only of imports. Don't forget to use your _variables.scss file from above.
 
 ## "Would I Hire You?" - 3 marks
 
