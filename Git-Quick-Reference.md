@@ -18,6 +18,10 @@ install Atlassian SourceTree Git GUI
 
 https://www.atlassian.com/software/sourcetree/overview
 
+### Learn the command line
+
+https://www.codecademy.com/learn/learn-the-command-line
+
 ---
 
 ## Basic Usage
