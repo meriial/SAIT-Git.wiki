@@ -4,8 +4,6 @@ Welcome to the SAIT Git wiki!
 
 [[ Assessment ]]
 
-[[ Sass Quick Reference ]]
-
 [[ Git Quick Reference ]]
 
 
