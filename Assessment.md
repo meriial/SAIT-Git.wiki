@@ -1,14 +1,14 @@
 Total marks: 10
 
-## Git - 4 marks
+## Git - 7 marks
 
-### Git Basics (1 mark)
+### Git Basics (3 mark)
 
 * Create and clone repo on BitBucket. It should be named WDBV-[Firstname][Lastname].
 * Your repo should contain your Sass work, below.
 * Invite instructor (username: meriial) to be admin on your repo, create branch, commit changes and merge them into master branch
 
-### Create and resolve a merge conflict (1 mark)
+### Create and resolve a merge conflict (2 mark)
 
 * Using branches, create a situation where merging the branches results in a conflict.
 * Resolve the conflict. Say how you resolved the conflict in your commit message.
