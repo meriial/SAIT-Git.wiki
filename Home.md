@@ -1,4 +1,4 @@
-Welcome to the SAIT-Git-Sass wiki!
+Welcome to the SAIT Git wiki!
 
 [[ Learning Outcomes ]]
 
