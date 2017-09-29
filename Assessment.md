@@ -7,7 +7,7 @@ Total marks: 10
 ### Git Basics (3 mark)
 
 * Create and clone repo on BitBucket. It should be named WBDV-[Firstname][Lastname].
-* Invite instructor (username: meriial) to be admin on your repo, create branch, commit changes and merge them into master branch
+* Invite instructor (username: meriial2017) to be admin on your repo, create branch, commit changes and merge them into master branch
 
 ### Create and resolve a merge conflict (2 mark)
 
@@ -20,7 +20,7 @@ Total marks: 10
 * Find a team of 3 or 4. Come up with a company name. (Imagine you are creating a startup. What is your startup name?)
 * Create a single repo for the team. Name it WBDV-CompanyName.
 * Make sure each team member has access to the repo
-* Invite the instructor (username: meriial) to be an admin in the team.
+* Invite the instructor (username: meriial2017) to be an admin in the team.
 * Team members should coordinate to create an `assignment.html` and `assignment.css` file.
 
 Each team member should
