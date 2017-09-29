@@ -5,27 +5,27 @@ Total marks: 10
 ### Git Basics (3 mark)
 
 * Create and clone repo on BitBucket. It should be named WDBV-[Firstname][Lastname].
-* Your repo should contain your Sass work, below.
 * Invite instructor (username: meriial) to be admin on your repo, create branch, commit changes and merge them into master branch
 
 ### Create and resolve a merge conflict (2 mark)
 
 * Using branches, create a situation where merging the branches results in a conflict.
+* The conflict should be obvious by reviewing the commit history in BitBucket.
 * Resolve the conflict. Say how you resolved the conflict in your commit message.
 
 ### Collaborate with a team (2 marks)
 
-* Find a team of 3. Come up with a company name. (Imagine you are creating a startup. What is your startup name?)
+* Find a team of 3 or 4. Come up with a company name. (Imagine you are creating a startup. What is your startup name?)
 * Create a single repo for the team. Name it WBDV-CompanyName.
 * Make sure each team member has access to the repo
 * Invite the instructor (username: meriial) to be an admin in the team.
-* Team members should coordinate to create an index.html and main.scss file, as well as _layout, _colours and _typography files.
+* Team members should coordinate to create an `assignment.html` and `assignment.css` file.
 
 Each team member should
 
 * create a branch
-* create a separate page for the site that has a link from index.html (ideas: about, team, contact us)
-* create an .scss file that contains page-specific styles (layouts, background images...) that is imported in main.scss
+* create a separate page for the site that is the team member's name: e.g. bob.html, sue.html, etc...
+* each team member's page should have a link from `assignment.html`
 * create a pull request
 * comment on the other team members' pull requests
 
