@@ -2,9 +2,11 @@ Total marks: 10
 
 ## Git - 7 marks
 
+> All changes considered for this assignment must have been made _after_ 3p.m. on the last day of class. (i.e. the work you did in class is not eligible for the assignment)
+
 ### Git Basics (3 mark)
 
-* Create and clone repo on BitBucket. It should be named WDBV-[Firstname][Lastname].
+* Create and clone repo on BitBucket. It should be named WBDV-[Firstname][Lastname].
 * Invite instructor (username: meriial) to be admin on your repo, create branch, commit changes and merge them into master branch
 
 ### Create and resolve a merge conflict (2 mark)
