@@ -2,7 +2,7 @@ Every time we restart our EC2 instance, it will get a new IP address.
 
 To assign a 'permanent' IP address, we need to use AWS Elastic IP addresses.
 
-> NOTE: if you have elastic IP addresses that are NOT assigned to running instances, you _will_ be charged for them.
+> NOTE: if you have elastic IP addresses that are NOT assigned to _running_ instances, you _will_ be charged for them.
 
 * Go to the EC2 console
 * Select `Elastic IPs` from the left nav
