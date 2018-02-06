@@ -17,3 +17,10 @@ To assign a 'permanent' IP address, we need to use AWS Elastic IP addresses.
 
 > REMEMBER, if you stop an instance, you need to de-allocate it's Elastic IP address or you _will_ be billed for it. (About $4/month)
 
+### To De-Allocate an address
+
+* First, you must dis-associate it from the stopped instance
+* Second, you must release the address
+
+Both of these commands can be run by selecting the Elastic IP address and using the respective command in the `Actions` menu.
+
