@@ -80,12 +80,13 @@ To ensure that your files are all there. You should also see the `.git` director
 
 ## The Happy Path
 
-* ON YOUR LOCAL MACHINE
+* *ON YOUR LOCAL MACHINE*
 * make a change
 * `git add .`
 * `git commit -m "REAL MESSAGE"`
 * `git push origin master`
-* ON YOUR EC2 MACHINE
+* *ON YOUR EC2 MACHINE*
 * `cd /var/www/html`
 * `git pull`
 
+Lather, rinse, repeat. This is the cycle you will use for deploying changes to your EC2 machine.
