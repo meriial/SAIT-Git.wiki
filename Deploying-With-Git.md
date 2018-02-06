@@ -85,7 +85,7 @@ To ensure that your files are all there. You should also see the `.git` director
 * `git add .`
 * `git commit -m "REAL MESSAGE"`
 * `git push origin master`
-* *ON YOUR EC2 MACHINE*
+* **ON YOUR EC2 MACHINE**
 * `cd /var/www/html`
 * `git pull`
 
