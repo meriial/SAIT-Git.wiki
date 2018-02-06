@@ -1,5 +1,7 @@
 SSH keys allow you to authenticate to other systems without using a password.
 
+## Generate Key
+
 > On your EC2 instance...
 
 ```
@@ -16,5 +18,16 @@ Next, we want to install the _public_ key in BitBucket. First, let's copy the co
 cat ~/.ssh/id_rsa.pub
 ```
 
-and copy everything from `ssh-rsa ...` through to `... ec2-user@ip-some-ip-address` _inclusive
+and copy everything from `ssh-rsa ...` through to `... ec2-user@ip-some-ip-address` _inclusive_
 
+## Install Key on BitBucket
+
+On BitBucket, 
+- go to `Settings`
+- go to `Access Keys`
+- Click `Add Key`
+- Paste the key that you copied
+- Give it a meaningful label like 'EC2 Instance'
+- Click `Add Key` to save
+
+All done! Try cloning your repo again.
