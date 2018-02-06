@@ -45,3 +45,19 @@ rm index.html
 ```
 
 should do the trick
+
+## Permission Denied
+
+If you get
+
+```
+Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+```
+
+then you need to set up an SSH key.
+
+[[ How to set up an SSH key on an EC2 instance ]]
