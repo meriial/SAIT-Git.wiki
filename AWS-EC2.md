@@ -1,0 +1,1 @@
+[[ Assigning an Elastic IP ]]
