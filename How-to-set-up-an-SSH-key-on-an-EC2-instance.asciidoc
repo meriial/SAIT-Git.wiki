@@ -1,0 +1,9 @@
+SSH keys allow you to authenticate to other systems without using a password.
+
+> On your EC2 instance...
+
+```
+ssh-keygen
+```
+
+and hit [Enter] for all the prompts. _Be sure to leave the passphrase empty_
