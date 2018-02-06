@@ -64,4 +64,10 @@ then you need to set up an SSH key.
 
 ## Clone Again
 
-After installing your key on BitBucket, you should be able to clone your repo now.
+After installing your key on BitBucket, you should be able to clone your repo now. You can run
+
+```
+ls -la
+```
+
+To ensure that your files are all there. You should also see the `.git` directory, showing that it is, indeed, a git repo.
