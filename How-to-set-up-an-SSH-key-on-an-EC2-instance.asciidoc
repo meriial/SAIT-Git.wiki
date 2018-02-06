@@ -23,11 +23,12 @@ and copy everything from `ssh-rsa ...` through to `... ec2-user@ip-some-ip-addre
 ## Install Key on BitBucket
 
 On BitBucket, 
-- go to `Settings`
-- go to `Access Keys`
-- Click `Add Key`
-- Paste the key that you copied
-- Give it a meaningful label like 'EC2 Instance'
-- Click `Add Key` to save
+
+* go to `Settings`
+* go to `Access Keys`
+* Click `Add Key`
+* Paste the key that you copied
+* Give it a meaningful label like 'EC2 Instance'
+* Click `Add Key` to save
 
 All done! Try cloning your repo again.
