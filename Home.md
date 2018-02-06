@@ -13,4 +13,4 @@ Videos can be found [here](https://www.youtube.com/playlist?list=PL3P9698hXhI20K
 
 [[ Deploying With Git ]]
 
-[[ Shell Commands ]]
+[[ Shell Command Reference ]]
