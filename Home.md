@@ -12,3 +12,5 @@ Slides can be found [here](https://docs.google.com/presentation/d/1Qid9y03eHWTHK
 Videos can be found [here](https://www.youtube.com/playlist?list=PL3P9698hXhI20KRiEPkJxd5Wzy9e607Rb).
 
 [[ Deploying With Git ]]
+
+[[ Shell Commands ]]
