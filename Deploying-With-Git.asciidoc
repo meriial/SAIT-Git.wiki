@@ -23,3 +23,17 @@ git
 ```
 cd /var/www/html
 ```
+
+5- Clone your repo into that directory with
+
+```
+git clone YOUR-REPO-URL .
+```
+
+e.g.
+
+```
+git clone git@bitbucket.org:meriial/sqola.git .
+```
+
+> Note that the trailing dot (`.`) is important. It tells git to put the repo _in this directory_ rather than make a new directory. Try it without the dot to see the difference.
