@@ -37,3 +37,11 @@ git clone git@bitbucket.org:meriial/sqola.git .
 ```
 
 > Note that the trailing dot (`.`) is important. It tells git to put the repo _in this directory_ rather than make a new directory. Try it without the dot to see the difference.
+
+IF you get the error `fatal: destination path '.' already exists and is not an empty directory.`, that is because you already have files in that directory that you need to remove. Something like...
+
+```
+rm index.html
+```
+
+should do the trick
