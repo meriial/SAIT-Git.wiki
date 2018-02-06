@@ -61,3 +61,7 @@ and the repository exists.
 then you need to set up an SSH key.
 
 [[ How to set up an SSH key on an EC2 instance ]]
+
+## Clone Again
+
+After installing your key on BitBucket, you should be able to clone your repo now.
