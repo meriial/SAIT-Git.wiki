@@ -7,3 +7,14 @@ ssh-keygen
 ```
 
 and hit [Enter] for all the prompts. _Be sure to leave the passphrase empty_
+
+This will generate 2 files: `~/.ssh/id_rsa` (the private key) and `~/.ssh/id_rsa.pub` (the public key).
+
+Next, we want to install the _public_ key in BitBucket. First, let's copy the contents by running
+
+```
+cat ~/.ssh/id_rsa.pub
+```
+
+and copy everything from `ssh-rsa ...` through to `... ec2-user@ip-some-ip-address` _inclusive
+
