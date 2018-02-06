@@ -1,0 +1,7 @@
+> This assumes that you have an EC2 instance already installed and running.
+
+1. Install git with
+
+```
+sudo yum install -y git
+```
