@@ -6,3 +6,14 @@ To assign a 'permanent' IP address, we need to use AWS Elastic IP addresses.
 
 * Go to the EC2 console
 * Select `Elastic IPs` from the left nav
+* Select `Allocate new address` and then `Allocate` (nothing more is required here)
+* Click `Close`
+* Next select the IP Address you just created from the list
+* Go to `Actions` and select `Associate address`
+* Then, select your running EC2 instance under the instance dropdown field
+* Click `Associate`
+* All done!!
+* Check in the master EC2 list that the IP Address for your instance is now blue (non-elastic IPs are black).
+
+> REMEMBER, if you stop an instance, you need to de-allocate it's Elastic IP address or you _will_ be billed for it. (About $4/month)
+
