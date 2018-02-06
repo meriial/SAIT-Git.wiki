@@ -20,6 +20,10 @@ Will edit a file using the nano editor.
 
 Use `control-o` to save, and `control-x` to exit.
 
+### `exit`
+
+Will log you out of the remote shell
+
 ### `TAB` 
 
 Will 'autocomplete' whatever file or directory you are typing
